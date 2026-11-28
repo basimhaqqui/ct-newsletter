@@ -1,35 +1,30 @@
 {
   "coins": {
     "BTC": {
-      "pctLong": 0,
-      "traders": 16,
-      "netN": -24571105
+      "pctLong": 0.026,
+      "traders": 18,
+      "netN": -21967667
     },
     "ETH": {
       "pctLong": 0,
-      "traders": 9,
-      "netN": -20165819
+      "traders": 8,
+      "netN": -19727125
     },
     "SOL": {
       "pctLong": 0,
       "traders": 8,
-      "netN": -9279615
+      "netN": -9133106
     },
     "HYPE": {
       "pctLong": 0,
       "traders": 11,
-      "netN": -6990208
+      "netN": -6874182
     },
     "ZEC": {
       "pctLong": 0,
       "traders": 6,
-      "netN": -3298635
-    },
-    "XMR": {
-      "pctLong": 0,
-      "traders": 4,
-      "netN": -1074458
+      "netN": -3237385
     }
   },
-  "updatedAt": 1795826977
+  "updatedAt": 1795877056
 }
