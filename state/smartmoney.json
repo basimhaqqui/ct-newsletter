@@ -1,25 +1,25 @@
 {
   "coins": {
     "BTC": {
-      "pctLong": 0.966,
-      "traders": 17,
-      "netN": 48425593
+      "pctLong": 0.891,
+      "traders": 20,
+      "netN": 42656907
     },
     "ETH": {
-      "pctLong": 0.761,
-      "traders": 10,
-      "netN": 2234715
+      "pctLong": 0.746,
+      "traders": 11,
+      "netN": 2150072
     },
     "HYPE": {
       "pctLong": 0.953,
       "traders": 6,
-      "netN": 1844219
+      "netN": 1844459
     },
     "STRK": {
       "pctLong": 1,
-      "traders": 5,
-      "netN": 2031375
+      "traders": 4,
+      "netN": 1425819
     }
   },
-  "updatedAt": 1798256944
+  "updatedAt": 1798286769
 }
